@@ -1,7 +1,8 @@
 # ProtoTools
 
-[![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-2.0-4baaaa.svg)](./code_of_conduct.md)
+[![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-3.0-4baaaa.svg)](./CODE_OF_CONDUCT.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+![PyPI Version](https://img.shields.io/pypi/v/prototools)
 ![maintenance](https://img.shields.io/maintenance/yes/2026)
 
        ___           __     ______          __  
