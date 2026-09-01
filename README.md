@@ -1,15 +1,13 @@
-# ProtoTools
+<p align="center">
+  <img src="https://raw.githubusercontent.com/proto-tools/docs/main/_static/logo_prototools.png" alt="ProtoTools Logo">
+</p>
 
-[![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-3.0-4baaaa.svg)](./CODE_OF_CONDUCT.md)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-![PyPI Version](https://img.shields.io/pypi/v/prototools)
-![maintenance](https://img.shields.io/maintenance/yes/2026)
-
-       ___           __     ______          __  
-      / _ \_______  / /____/_  __/__  ___  / /__
-     / ___/ __/ _ \/ __/ _ \/ / / _ \/ _ \/ (_-<
-    /_/  /_/  \___/\__/\___/_/  \___/\___/_/___/
-
+<p align="center">
+  <a href="./CODE_OF_CONDUCT.md"><img src="https://img.shields.io/badge/Contributor%20Covenant-3.0-4baaaa.svg" alt="Contributor Covenant"></a>
+  <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
+  <img src="https://img.shields.io/pypi/v/prototools" alt="PyPI Version">
+  <img src="https://img.shields.io/maintenance/yes/2026" alt="maintenance">
+</p>
 
 `prototools` is a set of tools that considerably reduce the amount of time
 spent writing console applications.
@@ -40,7 +38,6 @@ To uninstall the package:
 ```sh
 uv pip uninstall prototools
 ```
-
 
 ## Using standard `pip`
 
