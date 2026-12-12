@@ -1,153 +1,115 @@
-# Contributor Covenant 3.0 Code of Conduct
+# Code of Conduct
 
 ## Our Pledge
 
-We pledge to make our community welcoming, safe, and equitable for all.
+We are committed to making ProtoTools a welcoming, respectful, and inclusive
+open-source project where everyone can participate and contribute.
 
-We are committed to fostering an environment that respects and promotes the
-dignity, rights, and contributions of all individuals, regardless of
-characteristics including race, ethnicity, caste, color, age, physical
-characteristics, neurodiversity, disability, sex or gender, gender identity or
-expression, sexual orientation, language, philosophy or religion, national or
-social origin, socio-economic position, level of education, or other status.
-The same privileges of participation are extended to everyone who participates
-in good faith and in accordance with this Covenant.
+We welcome contributions from people of all backgrounds and experience levels,
+regardless of age, race, ethnicity, nationality, gender identity or expression,
+sexual orientation, disability, neurodiversity, religion, education, technical
+experience, or socio-economic status.
 
-## Encouraged Behaviors
+We believe that diverse perspectives and constructive collaboration help make
+the project better.
 
-While acknowledging differences in social norms, we all strive to meet our
-community's expectations for positive behavior. We also understand that our
-words and actions may be interpreted differently than we intend based on
-culture, background, or native language.
+## Expected Behavior
 
-With these considerations in mind, we agree to behave mindfully toward each
-other and act in ways that center our shared values, including:
+Everyone participating in the ProtoTools community is expected to:
 
-1. Respecting the **purpose of our community**, our activities, and our ways of
-   gathering.
-2. Engaging **kindly and honestly** with others.
-3. Respecting **different viewpoints** and experiences.
-4. **Taking responsibility** for our actions and contributions.
-5. Gracefully giving and accepting **constructive feedback**.
-6. Committing to **repairing harm** when it occurs.
-7. Behaving in other ways that promote and sustain the **well-being of our
-   community**.
+1. **Be respectful:** Treat others with kindness and consideration.
+2. **Be inclusive:** Welcome different perspectives, backgrounds, and levels of
+   experience.
+3. **Be constructive:** Provide thoughtful feedback and focus on improving the
+   project rather than criticizing individuals.
+4. **Be collaborative:** Work together in good faith and respect other
+   contributors' efforts.
+5. **Be accountable:** Take responsibility for your actions and address mistakes
+   constructively.
+6. **Be professional:** Keep discussions focused on the project and its
+   development.
 
-## Restricted Behaviors
+## Unacceptable Behavior
 
-We agree to restrict the following behaviors in our community. Instances,
-threats, and promotion of these behaviors are violations of this Code of
-Conduct.
+The following behaviors are not acceptable within the ProtoTools community:
 
-1. **Harassment.** Violating explicitly expressed boundaries or engaging in
-   unnecessary personal attention after any clear request to stop.
-2. **Character attacks.** Making insulting, demeaning, or pejorative comments
-   directed at a community member or group of people.
-3. **Stereotyping or discrimination.** Characterizing anyone’s personality or
-   behavior on the basis of immutable identities or traits.
-4. **Sexualization.** Behaving in a way that would generally be considered
-   inappropriately intimate in the context or purpose of the community.
-5. **Violating confidentiality**. Sharing or acting on someone's personal or
-   private information without their permission.
-6. **Endangerment.** Causing, encouraging, or threatening violence or other harm
-   toward any person or group.
-7. Behaving in other ways that **threaten the well-being** of our community.
+1. **Harassment:** Unwanted personal attention, intimidation, threats, or
+   repeated unwanted contact after a request to stop.
+2. **Discrimination:** Disrespectful or discriminatory behavior based on
+   personal characteristics or identity.
+3. **Personal attacks:** Insults, hostility, or deliberately demeaning comments
+   directed at other contributors.
+4. **Inappropriate conduct:** Unwanted sexual attention, inappropriate comments,
+   or other behavior that makes participation uncomfortable or unsafe.
+5. **Privacy violations:** Sharing personal information, private communications,
+   or confidential material without permission.
+6. **Threats and intimidation:** Threatening violence, encouraging harm, or
+   attempting to intimidate other community members.
+7. **Misrepresentation and plagiarism:** Impersonating another contributor or
+   submitting third-party work without proper attribution.
+8. **Disruptive behavior and spam:** Deliberately derailing discussions or
+   reviews, or posting irrelevant promotional and commercial content.
 
-### Other Restrictions
-
-1. **Misleading identity.** Impersonating someone else for any reason, or
-   pretending to be someone else to evade enforcement actions.
-2. **Failing to credit sources.** Not properly crediting the sources of content
-   you contribute.
-3. **Promotional materials**. Sharing marketing or other commercial content in
-   a way that is outside the norms of the community.
-4. **Irresponsible communication.** Failing to responsibly present content which
-   includes, links or describes any other restricted behaviors.
-
-## Reporting an Issue
-
-Tensions can occur between community members even when they are trying their
-best to collaborate. Not every conflict represents a code of conduct violation,
-and this Code of Conduct reinforces encouraged behaviors and norms that can help
-avoid conflicts and minimize harm.
-
-When an incident does occur, it is important to report it promptly. To report a
-possible violation, please contact the project maintainers via email. All
-reports will be handle with strict confidentiality.
-
-Community Moderators take reports of violations seriously and will make every
-effort to respond in a timely manner. They will investigate all reports of code
-of conduct violations, reviewing messages, logs, and recordings, or interviewing
-witnesses and other participants. Community Moderators will keep investigation
-and enforcement actions as transparent as possible while prioritizing safety and
-confidentiality. In order to honor these values, enforcement actions are carried
-out in private with the involved parties, but communicating to the whole
-community may be part of a mutually agreed upon resolution.
-
-## Addressing and Repairing Harm
-
-If an investigation by the Community Moderators finds that this Code of Conduct
-has been violated, the following enforcement ladder may be used to determine how
-best to repair harm, based on the incident's impact on the individuals involved
-and the community as a whole. Depending on the severity of a violation, lower
-rungs on the ladder may be skipped.
-
-1. Warning
-   1. Event: A violation involving a single incident or series of incidents.
-   2. Consequence: A private, written warning from the Community Moderators.
-   3. Repair: Examples of repair include a private written apology,
-      acknowledgement of responsibility, and seeking clarification on
-      expectations.
-2. Temporarily Limited Activities
-   1. Event: A repeated incidence of a violation that previously resulted in a
-      warning, or the first incidence of a more serious violation.
-   2. Consequence: A private, written warning with a time-limited cooldown
-      period designed to underscore the seriousness of the situation and give
-      the community members involved time to process the incident. The cooldown
-      period may be limited to particular communication channels or interactions
-      with particular community members.
-   3. Repair: Examples of repair may include making an apology, using the
-      cooldown period to reflect on actions and impact, and being thoughtful
-      about re-entering community spaces after the period is over.
-3. Temporary Suspension
-   1. Event: A pattern of repeated violation which the Community Moderators have
-      tried to address with warnings, or a single serious violation.
-   2. Consequence: A private written warning with conditions for return from
-      suspension. In general, temporary suspensions give the person being
-      suspended time to reflect upon their behavior and possible corrective
-      actions.
-   3. Repair: Examples of repair include respecting the spirit of the
-      suspension, meeting the specified conditions for return, and being
-      thoughtful about how to reintegrate with the community when the suspension
-      is lifted.
-4. Permanent Ban
-   1. Event: A pattern of repeated code of conduct violations that other steps
-      on the ladder have failed to resolve, or a violation so serious that the
-      Community Moderators determine there is no way to keep the community safe
-      with this person as a member.
-   2. Consequence: Access to all community spaces, tools, and communication
-      channels is removed. In general, permanent bans should be rarely used,
-      should have strong reasoning behind them, and should only be resorted to
-      if working through other remedies has failed to change the behavior.
-   3. Repair: There is no possible repair in cases of this severity.
-
-This enforcement ladder is intended as a guideline. It does not limit the
-ability of Community Managers to use their discretion and judgment, in keeping
-with the best interests of our community.
+These expectations apply to all interactions within the project, including
+technical discussions and code reviews.
 
 ## Scope
 
-This Code of Conduct applies within all community spaces, and also applies when
-an individual is officially representing the community in public or other
-spaces.
-Examples of representing our community include using an official email address,
-posting via an official social media account, or acting as an appointed
-representative at an online or offline event.
+This Code of Conduct applies to all spaces associated with the ProtoTools project,
+including:
+
+- GitHub Issues and Pull Requests.
+- GitHub Discussions, if enabled.
+- Project-related commits and code reviews.
+- Official communication channels and social media accounts.
+- Other spaces where someone is officially representing ProtoTools.
+
+This Code of Conduct also applies to interactions outside these spaces when an
+individual is officially representing the project.
+
+## Reporting Violations
+
+If you experience or witness behavior that violates this Code of Conduct, please
+report it privately to the project maintainers rather than through public
+GitHub Issues or Pull Requests. You can reach the maintainers via the contact
+details listed on their GitHub profiles.
+
+When submitting a report, providing the following information can help:
+
+- A description of the incident.
+- The individuals involved, if known.
+- Relevant links, messages, or other context.
+- Any additional information that may help understand the situation.
+
+Reports will be handled with strict confidentiality. Maintainers will review
+each report and take appropriate action based on the circumstances. Please
+avoid publicly discussing an ongoing report or sharing private information
+about the individuals involved.
+
+## Enforcement
+
+Project maintainers are responsible for addressing violations of this Code of
+Conduct. Depending on the nature and severity of the incident, possible actions
+include:
+
+1. **Warning:** A private written warning explaining the inappropriate behavior
+   and expected corrective steps.
+2. **Temporary restrictions:** Temporary limitations on participating in
+   project discussions, issues, or pull requests, along with conditions for
+   returning.
+3. **Removal of content:** Editing or removing inappropriate comments,
+   messages, or contributions.
+4. **Permanent ban:** Revoking access to project spaces and ending
+   participation in the community.
+
+Maintainers may skip intermediate steps depending on the severity of the
+incident. Enforcement decisions are made at the maintainers' discretion to
+protect the community and maintain a respectful environment.
 
 ## Attribution
 
-This Code of Conduct is adapted from the Contributor Covenant, version 3.0,
-permanently available at
+This Code of Conduct is adapted and condensed for ProtoTools from the
+Contributor Covenant, version 3.0, permanently available at
 [https://www.contributor-covenant.org/version/3/0/](https://www.contributor-covenant.org/version/3/0/).
 
 Contributor Covenant is stewarded by the Organization for Ethical Source and
