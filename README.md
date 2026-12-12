@@ -1,3 +1,5 @@
+# ProtoTools
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/proto-tools/docs/main/_static/logo_prototools.png" alt="ProtoTools Logo">
 </p>
@@ -6,69 +8,76 @@
   <a href="./CODE_OF_CONDUCT.md"><img src="https://img.shields.io/badge/Contributor%20Covenant-3.0-4baaaa.svg" alt="Contributor Covenant"></a>
   <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
   <img src="https://img.shields.io/pypi/v/prototools" alt="PyPI Version">
+  <img alt="PyPI Downloads" src="https://img.shields.io/pypi/dm/prototools">
   <img src="https://img.shields.io/maintenance/yes/2026" alt="maintenance">
 </p>
 
-`prototools` is a set of tools that considerably reduce the amount of time
-spent writing console applications.
+`prototools` is a collection of utilities designed to simplify and accelerate the
+development of interactive command-line applications and terminal interfaces.
 
 ## Installation
 
-`prototools` is available on [PyPi](https://pypi.org/project/prototools/) under
+`prototools` is available on [PyPI](https://pypi.org/project/prototools/) under
 the MIT license.
+
+> [!TIP]
+> Using a virtual environment is strongly recommended to keep dependencies isolated.
 
 ### Using `uv` (Recommended)
 
-To install directly into your environment:
+First, make sure you have `uv` installed.
 
-```sh
-uv pip install prototools
+Before installing `prototools`, you need to initialize a Python project.
+You can either create a new project or initialize one in an existing directory.
+
+Create a new project:
+
+```bash
+uv init <project-name>
+cd <project-name>
 ```
 
-(Or if you are managing a project using uv's project management: `uv add prototools`)
+Initialize an existing directory:
 
-To upgrade the package:
-
-```sh
-uv pip install --upgrade prototools
+```bash
+uv init
 ```
 
-To uninstall the package:
+Both commands generate a `pyproject.toml` file, which `uv` uses to manage
+project dependencies and configuration.
 
-```sh
-uv pip uninstall prototools
-```
+Once your project is initialized, you can manage `prototools` using the
+following commands:
+
+| Command                                | Description                      |
+| -------------------------------------- | -------------------------------- |
+| `uv add prototools`                    | Install the package              |
+| `uv lock --upgrade-package prototools` | Upgrade the package              |
+| `uv sync`                              | Synchronize project dependencies |
+| `uv remove prototools`                 | Uninstall the package            |
 
 ## Using standard `pip`
 
-Run the following command in your terminal:
+- Create a virtual environment: `python -m venv .venv`.
+- Activate the virtual environment:
+  - Linux/macOS: `source .venv/bin/activate`.
+  - Windows: `.venv\Scripts\activate`.
 
-```sh
-python -m pip install prototools
-```
+Then use the following commands:
 
-To upgrade the package:
-
-```sh
-python -m pip install --upgrade prototools
-```
-
-To uninstall the package:
-
-```sh
-python -m pip uninstall prototools
-```
-
-> [!TIP]
-> It's strongly recommended to use virtual environment.
+| Command                                      | Description           |
+| -------------------------------------------- | --------------------- |
+| `python -m pip install  prototools`          | Install the package   |
+| `python -m pip install --upgrade prototools` | Upgrade the package   |
+| `python -m pip uninstall prototools`         | Uninstall the package |
 
 ## Documentation
 
-You can read the full documentation [here](https://proto-tools.github.io/docs/)
+For detailed information about installation, usage, and available features,
+please refer to the [official documentation](https://proto-tools.github.io/docs/)
 
 ## Contribution
 
-You can contribute with `prototools` in so many ways (not just coding).
-Every idea is welcome! You can suggest new features or report a bug when
-you find it.
-Every contribution you make will be acknowledged in this project.
+Contributions are welcome! Whether it's suggesting new features, reporting bugs,
+improving documentation, or submitting pull requests, every contribution is
+valuable and appreciated.
