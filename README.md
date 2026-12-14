@@ -71,6 +71,31 @@ Then use the following commands:
 | `python -m pip install --upgrade prototools` | Upgrade the package   |
 | `python -m pip uninstall prototools`         | Uninstall the package |
 
+## Quick Start
+
+`prototools` provides starter templates to help you bootstrap your application.
+
+- Generate `main.py` file using the function template:
+
+  ```bash
+  prototools --template function
+  ```
+
+- Alternatively, generate a class-based starter:
+
+  ```bash
+  prototools --template class
+  ```
+
+Then run your generated entry point:
+
+```bash
+uv run main.py
+```
+
+If you use an activated virtual environment with `pip`, run
+`python -m prototools --template function` and `python main.py`.
+
 ## Documentation
 
 For detailed information about installation, usage, and available features,
