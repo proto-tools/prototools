@@ -12,8 +12,8 @@
   <img src="https://img.shields.io/maintenance/yes/2026" alt="maintenance">
 </p>
 
-`prototools` is a collection of utilities designed to simplify and accelerate the
-development of interactive command-line applications and terminal interfaces.
+`prototools` is a toolkit for building interactive command-line applications
+and terminal user interfaces.
 
 ## Installation
 
