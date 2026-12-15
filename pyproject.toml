@@ -1,0 +1,69 @@
+[project]
+name = "prototools"
+version = "0.1.33"
+description = "A toolkit for building interactive command-line applications and terminal user interfaces"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+authors = [{ name = "Miguel Kanashiro", email = "leugimkm@systrien.com" }]
+keywords = [
+  "ansi",
+  "canvas",
+  "cli",
+  "colors",
+  "components",
+  "console",
+  "inputs",
+  "interactive",
+  "menu",
+  "terminal",
+  "themes",
+  "toolbox",
+  "toolkit",
+  "tui",
+  "utilities",
+  "validation",
+]
+classifiers = [
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Programming Language :: Python :: Implementation :: CPython",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+  "Topic :: Terminals",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://proto-tools.github.io/prototools/"
+Documentation = "https://proto-tools.github.io/prototools/"
+Repository = "https://github.com/proto-tools/prototools"
+Issues = "https://github.com/proto-tools/prototools/issues"
+
+[project.scripts]
+prototools = "prototools.__main__:main"
+
+[tool.uv]
+package = true
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+  "furo>=2025.12.19",
+  "pytest>=9.1.1",
+  "sphinx-copybutton>=0.5.2",
+  "sphinx>=8.1.3",
+]
+
+[tool.uv.build-backend]
+module-name = "prototools"
+source-include = ["colors/themes/*.toml", "templates/*.toml"]
