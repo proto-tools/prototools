@@ -20,7 +20,7 @@ and terminal user interfaces.
 `prototools` is available on [PyPI](https://pypi.org/project/prototools/) under
 the MIT license.
 
-> [!TIP]
+> [!IMPORTANT]
 > Using a virtual environment is strongly recommended to keep dependencies isolated.
 
 ### Using `uv` (Recommended)
