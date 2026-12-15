@@ -93,8 +93,10 @@ Then run your generated entry point:
 uv run main.py
 ```
 
-If you use an activated virtual environment with `pip`, run
-`python -m prototools --template function` and `python main.py`.
+> [!NOTE]
+> If `main.py` already exists, `prototools` reports an error instead of
+> overwriting it. If you use an activated virtual environment with `pip`, run
+> `python -m prototools --template function` and `python main.py`.
 
 ## Documentation
 
