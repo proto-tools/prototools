@@ -101,12 +101,13 @@ uv run main.py
 ## Documentation
 
 For detailed information about installation, usage, and available features,
-please refer to the [official documentation](https://proto-tools.github.io/docs/)
+please refer to the [Official Documentation](https://proto-tools.github.io/docs/)
 
 ## Contribution
 
 Contributions are welcome! Whether it's suggesting new features, reporting bugs,
 improving documentation, or submitting pull requests, every contribution is
 valuable and appreciated.
-See the [contributing guide](./CONTRIBUTING.md) and our
+
+See the [Contributing Guide](./CONTRIBUTING.md) and our
 [Code of Conduct](./CODE_OF_CONDUCT.md) to get started.
