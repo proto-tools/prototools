@@ -109,5 +109,10 @@ Contributions are welcome! Whether it's suggesting new features, reporting bugs,
 improving documentation, or submitting pull requests, every contribution is
 valuable and appreciated.
 
-See the [Contributing Guide](./CONTRIBUTING.md) and our
-[Code of Conduct](./CODE_OF_CONDUCT.md) to get started.
+If you find a bug or have a feature request, please open an
+[issue](https://github.com/proto-tools/prototools/issues).
+
+> [!TIP]
+> See also the [Contributing Guide](./CONTRIBUTING.md) and our
+> [Code of Conduct](./CODE_OF_CONDUCT.md) to get started.
+
