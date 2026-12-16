@@ -2,7 +2,8 @@ import os
 import select
 import sys
 from collections import deque
-from collections.abc import Callable
+from collections.abc import Callable, Iterator
+from contextlib import contextmanager
 from enum import StrEnum
 from typing import ClassVar, Final
 
@@ -209,3 +210,67 @@ class Keyboard:
             bool: ``True`` when the key represents ``Escape``.
         """
         return key in (cls.ESC, "\x1b", b"\x1b")
+
+    @classmethod
+    def flush(cls) -> None:
+        """Discard any pending buffered key presses."""
+        cls._pending.clear()
+        if cls.IS_WINDOWS:
+            import msvcrt
+
+            while msvcrt.kbhit():  # type: ignore[reportAttributeAccessIssue]
+                msvcrt.getch()  # type: ignore[reportAttributeAccessIssue]
+            return
+        import termios
+
+        try:
+            fd = sys.stdin.fileno()
+            if os.isatty(fd):
+                termios.tcflush(fd, termios.TCIFLUSH)
+        except (OSError, ValueError, termios.error):
+            pass
+
+    @classmethod
+    @contextmanager
+    def ignore_input(cls) -> Iterator[None]:
+        """Suppress terminal echo during execution and flush buffered keys on exit."""
+        if cls.IS_WINDOWS:
+            try:
+                yield
+            finally:
+                cls.flush()
+            return
+        import termios
+
+        fd: int | None = None
+        old_settings = None
+        try:
+            current_fd = sys.stdin.fileno()
+            if os.isatty(current_fd):
+                settings = termios.tcgetattr(current_fd)
+                iflag, oflag, cflag, lflag, ispeed, ospeed, cc = settings
+                if isinstance(lflag, int):
+                    new_settings = [
+                        iflag,
+                        oflag,
+                        cflag,
+                        lflag & ~termios.ECHO,
+                        ispeed,
+                        ospeed,
+                        cc,
+                    ]
+                    termios.tcsetattr(current_fd, termios.TCSADRAIN, new_settings)
+                    fd = current_fd
+                    old_settings = settings
+        except (OSError, ValueError, termios.error):
+            fd = None
+            old_settings = None
+        try:
+            yield
+        finally:
+            if fd is not None and old_settings is not None:
+                try:
+                    termios.tcsetattr(fd, termios.TCSADRAIN, old_settings)
+                except (OSError, ValueError, termios.error):
+                    pass
+            cls.flush()

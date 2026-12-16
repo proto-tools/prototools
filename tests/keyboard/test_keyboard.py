@@ -1,4 +1,5 @@
-from unittest.mock import patch
+import sys
+from unittest.mock import MagicMock, patch
 
 from prototools.keyboard.base import Keyboard
 from prototools.keyboard.navigation import arrow_movement, move_position
@@ -24,6 +25,78 @@ def test_keyboard_helpers() -> None:
     assert Keyboard.is_escape("a") is False
 
 
+def test_keyboard_flush_clears_pending_and_handles_non_tty() -> None:
+    """Test flush clears buffered pending keys without failing on non-TTY stdin."""
+    Keyboard._pending.appendleft("x")
+    Keyboard._pending.appendleft("\x1b[A")
+
+    mock_stdin = MagicMock()
+    mock_stdin.fileno.return_value = 0
+
+    with (
+        patch.object(Keyboard, "IS_WINDOWS", False),
+        patch.object(sys, "stdin", mock_stdin),
+        patch("os.isatty", return_value=False),
+        patch("termios.tcflush") as mock_tcflush,
+    ):
+        Keyboard.flush()
+
+    assert len(Keyboard._pending) == 0
+    mock_tcflush.assert_not_called()
+
+
+def test_keyboard_ignore_input_non_tty_and_flushes_on_exit() -> None:
+    """Test ignore_input yields cleanly when stdin is not a TTY and flushes on exit."""
+    Keyboard._pending.appendleft("stale")
+    mock_stdin = MagicMock()
+    mock_stdin.fileno.return_value = 0
+    entered = False
+
+    with (
+        patch.object(Keyboard, "IS_WINDOWS", False),
+        patch.object(sys, "stdin", mock_stdin),
+        patch("os.isatty", return_value=False),
+        patch("termios.tcgetattr") as mock_getattr,
+        patch("termios.tcsetattr") as mock_setattr,Keyboard.ignore_input()
+    ):
+        entered = True
+        Keyboard._pending.appendleft("queued_during_block")
+
+    assert entered is True
+    assert len(Keyboard._pending) == 0
+    mock_getattr.assert_not_called()
+    mock_setattr.assert_not_called()
+
+
+def test_keyboard_ignore_input_tty_suppresses_echo_and_restores() -> None:
+    """Test ignore_input clears ECHO on TTY and restores original termios settings."""
+    echo_flag = 0x0008
+    original_lflag = 0x000F
+    settings = [0, 0, 0, original_lflag, 9600, 9600, []]
+
+    mock_stdin = MagicMock()
+    mock_stdin.fileno.return_value = 3
+
+    with (
+        patch.object(Keyboard, "IS_WINDOWS", False),
+        patch.object(sys, "stdin", mock_stdin),
+        patch("os.isatty", return_value=True),
+        patch("termios.ECHO", echo_flag),
+        patch("termios.TCSADRAIN", 1),
+        patch("termios.TCIFLUSH", 0),
+        patch("termios.tcgetattr", return_value=list(settings)),
+        patch("termios.tcsetattr") as mock_setattr,
+        patch("termios.tcflush") as mock_tcflush,
+    ):
+        with Keyboard.ignore_input():
+            applied_settings = mock_setattr.call_args_list[0][0][2]
+            assert applied_settings[3] == (original_lflag & ~echo_flag)
+
+        restored_settings = mock_setattr.call_args_list[1][0][2]
+        assert restored_settings[3] == original_lflag
+        mock_tcflush.assert_called_once_with(3, 0)
+
+
 def test_arrow_position() -> None:
     """Test menu position wrapping logic with the new modulo approach."""
     size = 3
@@ -38,7 +111,7 @@ def test_arrow_position() -> None:
 
 def test_arrow_movement() -> None:
     """Test arrow movement execution calling the provided callback."""
-    called_with = []
+    called_with: list[tuple[int, int]] = []
 
     def mock_callback(dx: int, dy: int) -> None:
         called_with.append((dx, dy))
@@ -64,7 +137,7 @@ def test_is_shift_character() -> None:
 
 @patch("prototools.keyboard.typing.key_down")
 @patch("prototools.keyboard.typing.key_up")
-def test_press(mock_key_up, mock_key_down) -> None:
+def test_press(mock_key_up: MagicMock, mock_key_down: MagicMock) -> None:
     """Test high-level press execution function."""
     press("a", presses=2)
     assert mock_key_down.call_count == 2
@@ -72,7 +145,7 @@ def test_press(mock_key_up, mock_key_down) -> None:
 
 
 @patch("prototools.keyboard.typing.press")
-def test_typewrite(mock_press) -> None:
+def test_typewrite(mock_press: MagicMock) -> None:
     """Test message typewrite execution."""
     typewrite("abc")
     assert mock_press.call_count == 3
