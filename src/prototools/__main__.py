@@ -1,5 +1,3 @@
-from __future__ import annotations
-
 import importlib.resources
 import logging
 import textwrap

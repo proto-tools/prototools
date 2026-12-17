@@ -1,5 +1,3 @@
-from __future__ import annotations
-
 from .canvas import Canvas
 from .cards import ListCard, TextCard, UmlCard
 from .models import (
