@@ -2,9 +2,7 @@ import warnings
 from collections import deque
 from collections.abc import Callable, Generator, Iterable, Iterator, Sequence
 from itertools import chain, filterfalse, tee, zip_longest
-from typing import Any, TypeVar
-
-T = TypeVar("T")
+from typing import Any
 
 
 def chunker[T](sequence: Sequence[T], size: int) -> Generator[Sequence[T], None, None]:

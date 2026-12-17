@@ -1,6 +1,6 @@
 from itertools import islice
 
-type Matrix[T] = list[list[T]]
+from ..types import Matrix
 
 
 def _is_empty[T](matrix: Matrix[T]) -> bool:

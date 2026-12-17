@@ -2,8 +2,9 @@ import json
 from pathlib import Path
 from typing import Literal, overload
 
+from ..types import JSON
+
 ReadMode = Literal["lines", "text", "json"]
-type JSON = dict[str, "JSON"] | list["JSON"] | str | int | float | bool | None
 
 
 @overload

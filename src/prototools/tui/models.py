@@ -1,8 +1,8 @@
-from collections.abc import Callable, Sequence
+from collections.abc import Sequence
 from dataclasses import dataclass
 from typing import Any
 
-type Colorizer = Callable[[str], str] | None
+from ..types import Colorizer
 
 
 def default_colorizer(text: str) -> str:

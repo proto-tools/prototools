@@ -1,10 +1,7 @@
 import webbrowser
-from collections.abc import Callable
 from typing import Any
 
-ControllerFactory = Callable[..., Any]
-ViewType = Any
-MvcPair = tuple[ControllerFactory, ViewType]
+from ..types import ControllerFactory, MvcPair, ViewType
 
 
 def mvc_setup(

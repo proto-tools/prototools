@@ -4,8 +4,6 @@ from typing import Any
 from ..core.constants import BORDER
 from ..utils.format import ansi_length
 
-type Matrix[T] = list[list[T]]
-
 
 def _validate_matrix(matrix: Sequence[Sequence[Any]]) -> None:
     """Ensure all rows in the matrix contain an identical number of columns.

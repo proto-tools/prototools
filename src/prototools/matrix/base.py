@@ -1,6 +1,6 @@
 from random import randint, random
 
-type Matrix[T] = list[list[T]]
+from ..types import Matrix
 
 
 def arange(rows: int, cols: int, start: int = 1, step: int = 1) -> Matrix:
