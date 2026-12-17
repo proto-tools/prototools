@@ -63,8 +63,7 @@ Source Code Reference
 
 Full runnable scripts for every guide live under `examples/tutorials/`_.
 
-.. _examples/tutorials/: https://github.com/proto-tools/prototools/main/tree/examples/tutorials/
-
+.. _examples/tutorials/: https://github.com/proto-tools/prototools/tree/main/examples/tutorials
 Execution
 ---------
 
