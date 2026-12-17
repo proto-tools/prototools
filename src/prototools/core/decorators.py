@@ -9,10 +9,7 @@ from typing import Any, cast, overload
 from prototools.colors.colorize import create_color
 from prototools.components.style import Border
 
-type FuncType = Callable[..., Any]
-type Decorator[**P, R] = Callable[[Callable[P, R]], Callable[P, R]]
-type AnyDecorator = Callable[[Callable[..., Any]], Callable[..., Any]]
-
+from ..types import AnyDecorator, FuncType
 
 PLUGINS: dict[str, FuncType] = {}
 

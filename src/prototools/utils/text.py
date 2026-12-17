@@ -6,9 +6,8 @@ from textwrap import dedent
 from ..colors import resolve_color
 from ..core.constants import BORDER
 from ..core.letters import CHARACTERS, PANEL
+from ..types import ColorSpec
 from .format import ansi_length, get_align_char, text_width, wrap_text
-
-type ColorSpec = str | Callable[[str], str]
 
 
 def _render_line(
