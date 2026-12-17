@@ -21,7 +21,6 @@ from .functions import (
 )
 from .iterables import chunker, flatten, grid, grouper, pairs, partition, tail
 from .loop import main_loop
-from .matrix import matrix, show_matrix
 from .mvc import mvc_launcher, mvc_setup
 from .terminal import (
     clear_current_line,
@@ -85,7 +84,6 @@ __all__ = [
     "grouper",
     "hide_cursor",
     "main_loop",
-    "matrix",
     "move_cursor",
     "mvc_launcher",
     "mvc_setup",
@@ -106,7 +104,6 @@ __all__ = [
     "show_blinking_cursor",
     "show_cols",
     "show_cursor",
-    "show_matrix",
     "strip_ansi",
     "strip_string",
     "tail",
