@@ -1,17 +1,14 @@
-from __future__ import annotations
-
 import sys
 from collections.abc import Callable, Iterable, Sequence
-from typing import Any
+from typing import Any, Self
 
 from ..colors.colorize import create_color
 from ..keyboard.navigation import NavigationAction, move_position
+from ..types import ColorSpec, InsetsSpec
 from .composer import Composer
 from .items import BackItem, ExitItem, FunctionItem, Item, ItemResult, SubmenuItem
 from .runner import Runner
 
-type ColorSpec = str | Callable[[str], str]
-type InsetsSpec = int | Sequence[int]
 type ItemSpec = Item | str | tuple[Any, ...] | list[Any]
 
 
@@ -82,7 +79,7 @@ class Menu:
         self._selected_index: int | None = None
         self._returned_value: Any = None
         self._running = False
-        self._parent: Menu | None = None
+        self._parent: Self | None = None
         self._color_select = (
             create_color(fg=color_select) if color_select is not None else None
         )
@@ -139,7 +136,7 @@ class Menu:
         return self._returned_value
 
     @property
-    def parent(self) -> Menu | None:
+    def parent(self) -> Self | None:
         """Parent menu, if this menu is a submenu."""
         return self._parent
 
@@ -148,7 +145,7 @@ class Menu:
         """Whether this menu has a parent menu."""
         return self._parent is not None
 
-    def set_parent(self, parent: Menu | None) -> None:
+    def set_parent(self, parent: Self | None) -> None:
         """Set the parent menu.
 
         Args:
@@ -242,7 +239,7 @@ class Menu:
         for item in items:
             self.add_item(item)
 
-    def add_submenu(self, text: str, submenu: Menu | Callable[[], Menu]) -> SubmenuItem:
+    def add_submenu(self, text: str, submenu: Self | Callable[[], Self]) -> SubmenuItem:
         """Add a submenu item.
 
         Args:
