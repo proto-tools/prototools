@@ -1,10 +1,7 @@
 from __future__ import annotations
 
 from collections.abc import Callable
-from typing import Any, TypeVar
-
-T = TypeVar("T")
-U = TypeVar("U")
+from typing import Self, overload
 
 
 class EmptyMaybeError(Exception):
@@ -39,7 +36,7 @@ class Maybe[T]:
             self.contains_value = contains_value
 
     @classmethod
-    def nothing(cls) -> Maybe[Any]:
+    def nothing(cls) -> Self:
         """Create an empty ``Maybe`` instance.
 
         Returns:
@@ -80,22 +77,28 @@ class Maybe[T]:
             )
         return self.value
 
-    def get(self, default: Any = None) -> T | Any:
+    @overload
+    def get(self) -> T | None: ...
+
+    @overload
+    def get[D](self, default: D) -> T | D: ...
+
+    def get[D](self, default: D | None = None) -> T | D | None:
         """Retrieve the inner value or a default fallback if empty.
 
         Args:
-            default (Any): Fallback value if the ``Maybe`` is empty.
+            default (D | None): Fallback value if the ``Maybe`` is empty.
                 Defaults to ``None``.
 
         Returns:
-            T | Any: The inner value or the fallback default.
+            T | D | None: The inner value or the fallback default.
         """
         try:
             return self.unwrap()
         except EmptyMaybeError:
             return default
 
-    def bind(self, func: Callable[[T], U]) -> Maybe[U]:
+    def bind[U](self, func: Callable[[T], U]) -> Maybe[U]:
         """Apply a function to the wrapped value and return a new ``Maybe``.
 
         Args:
@@ -114,7 +117,7 @@ class Maybe[T]:
         except Exception:  # noqa: BLE001
             return Maybe.nothing()
 
-    def __or__(self, func: Callable[[T], U]) -> Maybe[U]:
+    def __or__[U](self, func: Callable[[T], U]) -> Maybe[U]:
         """Pipe operator support for binding functions.
 
         Args:
