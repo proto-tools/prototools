@@ -6,11 +6,9 @@ import tempfile
 from collections.abc import Generator, Iterator, Sequence
 from contextlib import contextmanager
 from pathlib import Path
-from typing import Any, Literal, overload
+from typing import Any, overload
 
-type JSON = dict[str, "JSON"] | list["JSON"] | str | int | float | bool | None
-type RootType = dict[str, JSON] | list[JSON]
-type DatabaseMode = Literal["dict", "list"]
+from ..types import JSON, DatabaseMode, RootType
 
 
 class ProtoDB:

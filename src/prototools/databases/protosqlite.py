@@ -9,8 +9,7 @@ from pathlib import Path
 from types import TracebackType
 from typing import Any, Self
 
-type SQLiteValue = None | int | float | str | bytes
-type Row = dict[str, Any]
+from ..types import Row, SQLiteValue
 
 _IDENTIFIER = re.compile(r"^[A-Za-z_][A-Za-z0-9_]*$")
 

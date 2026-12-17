@@ -21,12 +21,12 @@ Example:
 from collections.abc import Callable
 from pathlib import Path
 
+from ..types import ColorSpec
 from .base import Color, ColorPalette, color_theme
 from .colorize import create_color
 from .tailwind import TAILWINDCSS
 
 THEMES_DIR = Path(__file__).parent / "themes"
-type ColorSpec = str | Callable[[str], str]
 
 # Predefined standard color functions
 black: Callable[[str], str] = create_color(fg="black")
