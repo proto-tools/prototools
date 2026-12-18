@@ -33,6 +33,7 @@ language = "en"
 pygments_style = "solarized-light"
 pygments_dark_style = "monokai"
 templates_path = ["_templates"]
+suppress_warnings = ["ref.python"]
 
 # -- Options for HTML output -------------------------------------------------
 # https://www.sphinx-doc.org/en/master/usage/configuration.html#options-for-html-output
