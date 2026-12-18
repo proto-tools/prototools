@@ -1,3 +1,4 @@
+from .bars import ProgressBar, progressbar
 from .decorators import (
     PLUGINS,
     RetryableError,
@@ -16,7 +17,6 @@ from .decorators import (
 )
 from .gui import messagebox
 from .letters import CHARACTERS
-from .progressbar import ProgressBar, progressbar
 from .screen import Screen
 
 __all__ = [

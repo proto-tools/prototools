@@ -150,11 +150,11 @@ Source Tree Reference
    │   │   └── widgets.py
    │   ├── core/
    │   │   ├── __init__.py
+   │   │   ├── bars.py
    │   │   ├── constants.py
    │   │   ├── decorators.py
    │   │   ├── gui.py
    │   │   ├── letters.py
-   │   │   ├── progressbar.py
    │   │   └── screen.py
    │   ├── databases/
    │   │   ├── __init__.py

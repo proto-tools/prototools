@@ -4,6 +4,14 @@ prototools.core package
 Submodules
 ----------
 
+prototools.core.bars module
+---------------------------
+
+.. automodule:: prototools.core.bars
+   :members:
+   :show-inheritance:
+   :undoc-members:
+
 prototools.core.constants module
 --------------------------------
 
@@ -32,14 +40,6 @@ prototools.core.letters module
 ------------------------------
 
 .. automodule:: prototools.core.letters
-   :members:
-   :show-inheritance:
-   :undoc-members:
-
-prototools.core.progressbar module
-----------------------------------
-
-.. automodule:: prototools.core.progressbar
    :members:
    :show-inheritance:
    :undoc-members:

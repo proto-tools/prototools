@@ -2,7 +2,7 @@ from typing import Any
 
 import pytest
 
-from prototools.core.progressbar import ProgressBar, progressbar
+from prototools.core.bars import ProgressBar, progressbar
 
 
 def _wrap_tag(tag: str) -> Any:
