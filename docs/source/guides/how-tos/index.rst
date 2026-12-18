@@ -6,7 +6,7 @@ Task-focused guides showing how to solve specific problems and combine
 
 .. toctree::
    :maxdepth: 1
-   :hideen:
+   :hidden:
 
    working_with_matrices
 

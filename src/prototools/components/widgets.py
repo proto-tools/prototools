@@ -223,7 +223,7 @@ class Items(Component):
         │                                                 │
         │  > 1 - Accounts                                 │
         │    2 - Transactions                             │
-        │ 
+        │
     """
 
     def __init__(
@@ -256,7 +256,6 @@ class Items(Component):
             selected = index == self.current_index
             marker = self.marker if selected else " "
             if self.show_numbers:
-
                 text = f"{marker} {index + 1} - {item.text}"
             else:
                 text = f"{marker} {item.text}"
@@ -324,8 +323,8 @@ class Prompt(Component):
 
     Note:
 
-        The prompt (``> ``) is typically generated in a separate input
-        flow line.
+        The prompt (``>`` with a trailing space) is typically generated in a
+        separate input flow line.
 
     Example:
         Script::

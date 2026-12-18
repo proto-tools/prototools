@@ -12,7 +12,7 @@ Apply standard terminal colors to improve the readability of console output.
 .. literalinclude:: ../../../../examples/recipes/colors_standard_colors.py
 
 Using Truecolor & Hex Colors
---------------------------
+----------------------------
 
 Use 24-bit Truecolor hex codes via ``create_color`` and palettes such as
 Tailwind CSS, Gruvbox, or Solarized:
