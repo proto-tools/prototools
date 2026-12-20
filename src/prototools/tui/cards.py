@@ -3,7 +3,6 @@ from __future__ import annotations
 from collections.abc import Sequence
 from dataclasses import dataclass, field
 from typing import TYPE_CHECKING
-from typing_extensions import List
 
 from ..components.style import Border, Style
 from ..utils.format import text_width
