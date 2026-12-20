@@ -3,6 +3,7 @@ from __future__ import annotations
 from collections.abc import Sequence
 from dataclasses import dataclass, field
 from typing import TYPE_CHECKING
+from typing_extensions import List
 
 from ..components.style import Border, Style
 from ..utils.format import text_width
@@ -147,7 +148,7 @@ class TextCard(Card):
         Args:
             canvas (Canvas): Target drawing surface.
         """
-        super().draw(canvas)
+        super(TextCard, self).draw(canvas)
         canvas.write_at(self.x + 1, self.y + 1, self.text)
 
 
@@ -180,7 +181,7 @@ class ListCard(Card):
         Args:
             canvas (Canvas): Target drawing surface.
         """
-        super().draw(canvas)
+        super(ListCard, self).draw(canvas)
         for idx, item in enumerate(self.items):
             canvas.write_at(self.x + 1, self.y + idx + 1, str(item))
 
