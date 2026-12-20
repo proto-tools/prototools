@@ -30,6 +30,9 @@ jobs:
           uv sync --locked
           uv run --locked pytest -v
 
+      - name: Generate PyPI README
+        run: uv run --no-sync python scripts/transform.py
+
       - name: Build package
         run: uv build
 
