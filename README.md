@@ -1,7 +1,7 @@
 # ProtoTools
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/proto-tools/docs/main/_static/logo_prototools.png" alt="ProtoTools Logo">
+  <img src="https://raw.githubusercontent.com/proto-tools/prototools/main/docs/source/_static/logo.png" alt="ProtoTools Logo">
 </p>
 
 <p align="center">
