@@ -67,7 +67,7 @@ Then use the following commands:
 
 | Command                                      | Description           |
 | -------------------------------------------- | --------------------- |
-| `python -m pip install  prototools`          | Install the package   |
+| `python -m pip install prototools`           | Install the package   |
 | `python -m pip install --upgrade prototools` | Upgrade the package   |
 | `python -m pip uninstall prototools`         | Uninstall the package |
 
