@@ -101,7 +101,7 @@ uv run main.py
 ## Documentation
 
 For detailed information about installation, usage, and available features,
-please refer to the [Official Documentation](https://proto-tools.github.io/docs/)
+please refer to the [Official Documentation](https://proto-tools.github.io/prototools/)
 
 ## Contribution
 
